@@ -111,6 +111,7 @@
   ],
   "events": [
     {
+      "id": "guenons-sufi-affiliation",
       "year": 1912,
       "date": "1912",
       "dateVerified": false,
@@ -125,6 +126,7 @@
       ]
     },
     {
+      "id": "le-theosophisme",
       "year": 1921,
       "date": "1921",
       "dateVerified": true,
@@ -139,6 +141,7 @@
       ]
     },
     {
+      "id": "orient-et-occident",
       "year": 1924,
       "date": "1924",
       "dateVerified": true,
@@ -153,6 +156,7 @@
       ]
     },
     {
+      "id": "la-crise-du-monde-moderne",
       "year": 1927,
       "date": "1927",
       "dateVerified": true,
@@ -168,6 +172,7 @@
       ]
     },
     {
+      "id": "guenon-moves-to-cairo",
       "year": 1930,
       "date": "1930",
       "dateVerified": true,
@@ -182,6 +187,7 @@
       ]
     },
     {
+      "id": "schuon-initiated-in-the-alawiyya",
       "year": 1932,
       "date": "1932",
       "dateVerified": false,
@@ -197,6 +203,7 @@
       ]
     },
     {
+      "id": "schuon-made-muqaddam",
       "year": 1935,
       "date": "1935",
       "dateVerified": false,
@@ -212,6 +219,7 @@
       ]
     },
     {
+      "id": "independent-shaykh",
       "year": 1936,
       "date": "1936",
       "dateVerified": true,
@@ -227,6 +235,7 @@
       ]
     },
     {
+      "id": "order-settles-in-lausanne",
       "year": 1941,
       "date": "1941",
       "dateVerified": true,
@@ -241,6 +250,7 @@
       ]
     },
     {
+      "id": "plains-indian-dimension-begins",
       "year": 1947,
       "date": "1947",
       "dateVerified": true,
@@ -256,6 +266,7 @@
       ]
     },
     {
+      "id": "transcendent-unity-of-religions",
       "year": 1948,
       "date": "1948",
       "dateVerified": true,
@@ -270,6 +281,7 @@
       ]
     },
     {
+      "id": "valsan-split",
       "year": 1950,
       "date": "1950-11",
       "dateVerified": true,
@@ -285,6 +297,7 @@
       ]
     },
     {
+      "id": "death-of-rene-guenon",
       "year": 1951,
       "date": "1951-01-07",
       "dateVerified": true,
@@ -298,6 +311,7 @@
       ]
     },
     {
+      "id": "marian-visions",
       "year": 1965,
       "date": "1965",
       "dateVerified": true,
@@ -313,6 +327,7 @@
       ]
     },
     {
+      "id": "bloomington-chapter-founded",
       "year": 1967,
       "date": "1967",
       "dateVerified": true,
@@ -327,6 +342,7 @@
       ]
     },
     {
+      "id": "maryamiyya-enters-the-name",
       "year": 1969,
       "date": "1969",
       "dateVerified": true,
@@ -341,6 +357,7 @@
       ]
     },
     {
+      "id": "huston-smith-meets-schuon-and-joins",
       "year": 1974,
       "date": "1974",
       "dateVerified": true,
@@ -354,6 +371,7 @@
       ]
     },
     {
+      "id": "schuon-moves-to-bloomington",
       "year": 1980,
       "date": "1980",
       "dateVerified": true,
@@ -369,6 +387,7 @@
       ]
     },
     {
+      "id": "nasrs-washington-platform",
       "year": 1984,
       "date": "1984",
       "dateVerified": true,
@@ -384,6 +403,7 @@
       ]
     },
     {
+      "id": "brazilian-branch-founded",
       "year": 1986,
       "date": "1986",
       "dateVerified": false,
@@ -429,6 +449,7 @@
       ]
     },
     {
+      "id": "olavo-breaks-with-schuon",
       "year": 1987,
       "date": "1987",
       "dateVerified": false,
@@ -454,6 +475,7 @@
       ]
     },
     {
+      "id": "bloomington-affair-indictment-and-dismissal",
       "year": 1991,
       "date": "1991-10-15/11-20",
       "dateVerified": true,
@@ -472,6 +494,7 @@
       ]
     },
     {
+      "id": "schuon-retires",
       "year": 1992,
       "date": "1992",
       "dateVerified": true,
@@ -486,6 +509,7 @@
       ]
     },
     {
+      "id": "death-of-frithjof-schuon",
       "year": 1998,
       "date": "1998-05-05",
       "dateVerified": true,
@@ -505,6 +529,7 @@
       ]
     },
     {
+      "id": "death-of-martin-lings",
       "year": 2005,
       "date": "2005-05-12",
       "dateVerified": true,
@@ -518,6 +543,7 @@
       ]
     },
     {
+      "id": "death-of-rama-coomaraswamy",
       "year": 2006,
       "date": "2006-07-19",
       "dateVerified": true,
@@ -533,6 +559,7 @@
       ]
     },
     {
+      "id": "olavo-honored-by-bannon-and-bolsonaro",
       "year": 2019,
       "date": "2019-03",
       "dateVerified": true,
@@ -548,6 +575,7 @@
       ]
     },
     {
+      "id": "borella-publishes-his-critique-of-guenon",
       "year": 1997,
       "date": "1997",
       "dateVerified": true,
@@ -564,6 +592,7 @@
       ]
     },
     {
+      "id": "death-of-olavo-de-carvalho",
       "year": 2022,
       "date": "2022-01-24",
       "dateVerified": true,
@@ -578,6 +607,7 @@
       ]
     },
     {
+      "id": "public-polemic-over-christian-hermeticism",
       "year": 2025,
       "date": "2025-06/2026-01",
       "dateVerified": true,
@@ -598,6 +628,7 @@
   ],
   "figures": [
     {
+      "id": "rene-guenon-abd-al-wahid-yahya",
       "name": "René Guénon (Abd al-Wahid Yahya)",
       "role": "Founder of the Traditionalist School; French metaphysician, Cairo-based Sufi from 1930; backed Vâlsan's 1950 separation from Schuon's branch.",
       "dates": "1886–1951",
@@ -607,6 +638,7 @@
       ]
     },
     {
+      "id": "frithjof-schuon-isa-nur-ad-din-ahmad",
       "name": "Frithjof Schuon (Isa Nur ad-Din Ahmad)",
       "role": "Founder and shaykh of the branch that became the Maryamiyya (1936–1992); leading perennialist author ('The Transcendent Unity of Religions').",
       "dates": "1907–1998",
@@ -616,6 +648,7 @@
       ]
     },
     {
+      "id": "ananda-k-coomaraswamy",
       "name": "Ananda K. Coomaraswamy",
       "role": "Art historian (Boston Museum of Fine Arts); with Guénon and Schuon one of the school's three founding authors. Biographical dates verified: 22 August 1877 (Colombo) – 9 September 1947 (Needham, Massachusetts).",
       "dates": "1877–1947",
@@ -626,6 +659,7 @@
       ]
     },
     {
+      "id": "rama-p-coomaraswamy",
       "name": "Rama P. Coomaraswamy",
       "role": "Son of Ananda; cardiac surgeon, later psychiatrist; professor of ecclesiastical history at the SSPX's St. Thomas Aquinas seminary at Ridgefield, Connecticut 'for five years' — that is, until about 1983 — per the 2007 memorial by William Stoddart and Mateus Soares de Azevedo, which says nothing further about his part in the Society's internal disputes. The stronger claim in circulation, that he drew the future SSPV founders to [[sedevacantism]], rests on a mirror of a since-deleted Wikipedia article alone and is recorded here as unverified — Fr. Anthony Cekada's own account of the 1983 split does not mention him; the fsspx project carries that dispute. Sedevacantist priest ordained in 1999 by Bishop José Ramón López-Gastón of the Thục line (per his own published account); contributor to the Foundation for Traditional Studies' journal Sophia. Per Sedgwick (Against the Modern World, p. 161) he was never a formal Maryamiyya member but a personal follower of Schuon who led a Catholic group practicing dhikr-like repetitive prayer with Christian concepts — see the fsspx project's dossier. In Olavo de Carvalho's Curso Online de Filosofia, aula 279 (17 January 2015), he is called a traditionalist Catholic theologian and Schuon's second-closest collaborator, and Carvalho says it was he who put him in contact with the tariqa. That is an interested third party's characterization; it does not displace Sedgwick, and the same speaker said in aula 169 (25 August 2012) that Schuon had several right arms, like an octopus. Recorded as his attributed claim and raised with the fsspx dossier rather than adopted.",
       "dates": "1929–2006",
@@ -642,6 +676,7 @@
       ]
     },
     {
+      "id": "titus-burckhardt-ibrahim-izz-ad-din",
       "name": "Titus Burckhardt (Ibrahim Izz ad-Din)",
       "role": "Swiss author on sacred art and civilization; Schuon's closest lifelong collaborator. Asked in Olavo de Carvalho's Curso Online de Filosofia, aula 156 (26 May 2012), about Burckhardt's conversion to Islam, Carvalho answered that Burckhardt never converted, because nobody in a [[tariqa]]'s elite converts and the notion has no place at that level, and that Schuon was Burckhardt's shaykh. The first half sits against this dataset's own record of Burckhardt under a Muslim name and is carried as his attributed claim, not as a correction.",
       "dates": "1908–1984",
@@ -652,6 +687,7 @@
       ]
     },
     {
+      "id": "martin-lings-abu-bakr-siraj-ad-din",
       "name": "Martin Lings (Abu Bakr Siraj ad-Din)",
       "role": "British Arabist and Shakespeare scholar, author of the celebrated 'Muhammad' (1983); head of the order's London line; advised the founding of the Brazilian branch. Olavo de Carvalho, who was in the order in the 1980s, described him from personal acquaintance in the Curso Online de Filosofia: in aula 036 (12 December 2009) he named Lings among the few teachers he had and said he had known him and counted him a friend; in aula 041 (16 January 2010) he said he had corresponded with Lings for a long time and later met him in Peru, called him a great man and his Muhammad a masterpiece, and at the same time said Lings was a Muslim conducting a strategic action on behalf of Islam and that the Prince of Wales became his disciple after writing a preface to Lings's book on Shakespeare — an attributed political reading, not a finding, and separable from the biographical detail. In the same lectures he twice calls Lings a former director of the British Museum; Lings was Keeper of Oriental Manuscripts and Printed Books there, not its director, and the error is noted as a caution on the reliability of these lectures about other people's lives. Carvalho also said (aula 041) that Lings became shaykh of the tariqa shortly after Schuon's death — see the 1998 entry, where that claim sits beside the no-named-successor account rather than replacing it. Nothing is quoted: the corpus text is a community transcription unchecked against the audio.",
       "dates": "1909–2005",
@@ -663,6 +699,7 @@
       ]
     },
     {
+      "id": "seyyed-hossein-nasr",
       "name": "Seyyed Hossein Nasr",
       "role": "University Professor of Islamic Studies at George Washington University (from 1984); founder of the Foundation for Traditional Studies; head of the order's Washington line; the school's most prominent academic voice. Carvalho met him and assessed him twice, differently, in the Curso Online de Filosofia: in aula 228 (16 November 2013) he described Nasr's Iranian upbringing and MIT training with admiration and said that on meeting him he found not only great learning but an intrinsic nobility of presence he had rarely seen; in aula 241 (1 March 2014) he called Nasr's history-of-science work wholly disinterested and his expositions of Sufism faithful, while judging his later books ideological propaganda for Schuon. In the same 2014 lecture he reported — as hearsay, on which he did not vouch — that after Schuon's tariqa ended Nasr was said to head a new one while another sector followed a different man. All of this is his attributed opinion; it does not displace the published scholarship above, and nothing is quoted from an audio-unverified transcription.",
       "dates": "b. 1933",
@@ -674,6 +711,7 @@
       ]
     },
     {
+      "id": "michel-valsan-mustafa-abd-al-aziz",
       "name": "Michel Vâlsan (Mustafa Abd al-Aziz)",
       "role": "Romanian diplomat and esoterist; led the Paris Alawiyya and separated it from Schuon's branch in 1950 with Guénon's approval, founding the sharia-observant 'Guénonian-orthodox' line; editor of Études Traditionnelles. Biographical dates verified: 1 February 1907 (Brăila) – 26 November 1974 (Antony); the Wikipedia article is internally inconsistent about his age at death, but not about the dates themselves. Carvalho's account of the same split, in the Curso Online de Filosofia, aula 209 (29 June 2013), is consistent with this in outline and adds a name: he said the tariqas that had formed divided in two, between 'guénonistas' and the 'perenialistas' who followed Schuon, that the Guénonian half closed its orders to non-Muslims and required full observance of the sharia, and that roughly half of them were led above all by Vâlsan — a Romanian — and afterwards by Charles-André Gilis. Gilis is not otherwise documented in this dataset; the succession is recorded as Carvalho's attributed claim. An undated lecture (aula 414, no date recoverable from the file) gives a much more colourful account of how Vâlsan came to Guénon; it is not cited here because it cannot be dated and has not been checked against audio.",
       "dates": "1907–1974",
@@ -685,6 +723,7 @@
       ]
     },
     {
+      "id": "victor-danner",
       "name": "Victor Danner",
       "role": "Indiana University professor who founded the Bloomington chapter (1967), seeding the community that became the order's headquarters. Biographical dates verified: 22 October 1926 – 28 October 1990.",
       "dates": "1926–1990",
@@ -694,6 +733,7 @@
       ]
     },
     {
+      "id": "whitall-perry",
       "name": "Whitall Perry",
       "role": "American compiler of 'A Treasury of Traditional Wisdom'; member of Schuon's circle in Lausanne and Bloomington. Three dated lectures of Olavo de Carvalho's Curso Online de Filosofia mention him, all as Carvalho's attributed account: aula 206 (1 June 2013), that he met Perry on his first visit to the United States, in '86; aula 169 (25 August 2012), that Perry was one of Schuon's right arms — with the qualifier that Schuon had several right arms, like an octopus, which is worth keeping in view whenever this speaker ranks anyone in the order; and aula 279 (17 January 2015), that Perry compiled the Treasury under Schuon's guidance.",
       "dates": "1920–2005",
@@ -706,6 +746,7 @@
       ]
     },
     {
+      "id": "huston-smith",
       "name": "Huston Smith",
       "role": "Scholar of world religions ('The World's Religions'); encountered Schuon in 1974 and joined the order, per Sedgwick, who calls him “America's best-known ‘soft’ Traditionalist”.",
       "dates": "1919–2016",
@@ -715,6 +756,7 @@
       ]
     },
     {
+      "id": "marco-pallis",
       "name": "Marco Pallis",
       "role": "British-Greek mountaineer and author on Tibetan Buddhism; Traditionalist author. Biographical dates verified: 19 June 1895 (Liverpool) – 5 June 1989. In Olavo de Carvalho's Curso Online de Filosofia, aula 279 (17 January 2015), Carvalho said he first came to Schuon's tariqa through Pallis. That is the only account of Pallis's relation to the order carried here; it is an interested participant's, and it is not corroborated.",
       "dates": "1895–1989",
@@ -726,6 +768,7 @@
       ]
     },
     {
+      "id": "thomas-yellowtail",
       "name": "Thomas Yellowtail",
       "role": "Crow Sun Dance chief and medicine man — the English Wikipedia article describes him as 'a medicine man for over thirty years'. Per the English Wikipedia article on Schuon he adopted Schuon into the Crow tribe in 1984 (the article on the order says 1987), visited him every year and 'remained Schuon's intimate friend until his death in 1993' — the Plains Indian thread of the 1947 entry. No source located here documents any affiliation with the Maryamiyya or with any Sufi order: what is documented is the adoption and the friendship, not membership.",
       "dates": "7 March 1903 – 24 November 1993",
@@ -737,6 +780,7 @@
       ]
     },
     {
+      "id": "jean-borella",
       "name": "Jean Borella",
       "role": "French Catholic philosopher; professor of metaphysics and ancient/medieval philosophy at the University of Nancy (Nancy-II) from 1977 until his 1995 retirement. Long counted a Traditionalist and a personal follower of Schuon: per Sedgwick (Against the Modern World, p. 161) he 'led a subsidiary group of perhaps fifty Catholic Traditionalists', of whom Sedgwick writes 'None of these Christians were actually members of the Maryamiyya, but they followed Schuon personally as a Maryami would' — a follower, on this account, not an initiate. Long-time co-editor of the journal Connaissance des religions (per Sedgwick's blog, June 2022); Philitt (2017) calls him a 'disciple' of Schuon. He later distanced himself from the school — criticizing Guénon on the Christian sacraments and Schuon's 'supra-confessional esoterism'. No source found asserts a formal initiation. Carvalho read him the same way, from the other side: in the Curso Online de Filosofia, aula 043 (30 January 2010) he named Borella as one of the two or three people doing the work he thought necessary — absorbing the Guénon–Schuon legacy without prejudice and then asking what its relation to Christianity actually is — and singled out Borella's objection that the noun 'esoterism' has no ancient Greek ancestor at all; in aula 081 (30 October 2010) he said Borella began as a Guénonian of strict observance and that his later books are terribly anti-Guénonian, dismantling the thing from inside, and that he himself was learning to free himself from Guénon through Borella. Carvalho's characterizations are attributed and do not bear on the membership question, which no source in this dataset resolves in favour of initiation. The related Borella / Dom Basílio Méramo controversy that Carvalho described in aula 075 (18 September 2010) is recorded in the fsspx project, which owns the Catholic-traditionalist side; it is not duplicated here.",
       "dates": "b. 21 May 1930",
@@ -753,6 +797,7 @@
       ]
     },
     {
+      "id": "james-s-cutsinger",
       "name": "James S. Cutsinger",
       "role": "American scholar; Eastern Orthodox Christian; professor at the University of South Carolina (1980–2018) and editor/translator of several of Schuon's books. Per Sedgwick's blog (16 January 2023) he was 'a leading follower of Frithjof Schuon in a personal capacity, though never (as an Orthodox Christian) a formal member of the tariqa' — the same post associates him with Terry Moore and Hasan Awan's 2017 separation of a Washington–Baltimore branch. His documented office was secretary to the Foundation for Traditional Studies (a claim that he was 'Schuon's personal secretary' is unverified and not asserted here).",
       "dates": "1953–2020",
@@ -764,6 +809,7 @@
       ]
     },
     {
+      "id": "wolfgang-smith",
       "name": "Wolfgang Smith",
       "role": "Austrian-American mathematician, physicist and Catholic perennialist author; published by Angelico Press, with his collected works carried by his Philos-Sophia Initiative. Documented intellectual engagement with Nasr — Nasr reviewed his 'The Quantum Enigma' in the journal Sophia (1997) — but no source documents membership of any Sufi order: his relation to the school is one of affinity, not initiation. Sacred Web (a perennialist journal — sympathetic, labeled) records that he wished to be remembered 'as a believing Christian' and attended the Tridentine Mass.",
       "dates": "1930–2024",
@@ -775,6 +821,7 @@
       ]
     },
     {
+      "id": "charles-upton",
       "name": "Charles Upton",
       "role": "American poet and metaphysical author; adjacent to the Maryamiyya but, by his own 2017 'Confession' (self-disclosure), never a member of it. He and his wife joined the Nimatullahi Sufi Order under Javad Nurbakhsh in 1988; his wife Jennifer was later initiated into the Maryamiyya through Schuon's muqaddam Seyyed Hossein Nasr, 'though I remained with the Nimatullahis'; from 2010 he became an initiate of a separate order in an 'Alawiyya-descended [[silsila]]. He writes critically on the Schuon-scandal era. Never to be described as an 'ex-Maryami' — adjacency is not initiation. A COF cross-reference of this dataset against the vaulted Curso Online de Filosofia corpus surfaces him in three lectures (aulas 342, 343 and 497), and one of them describes him in passing as a member of a Guénonian tariqa. That does not touch the record above and must not be read as Maryamiyya membership: all three files are in the corpus's unreviewed half, none carries a recoverable date, none has been checked against audio, and a third party's passing description is in any case not the kind of evidence this project accepts for membership — which requires self-disclosure or published scholarship. His own 2017 self-disclosure, that he was never a member of the Maryamiyya, stands. The lectures are noted here as a located lead, deliberately uncited, so that the mention is not later mistaken for new evidence.",
       "dates": "b. 1948?",
@@ -784,6 +831,7 @@
       ]
     },
     {
+      "id": "olavo-de-carvalho",
       "name": "Olavo de Carvalho",
       "role": "Brazilian essayist; joined the Maryamiyya in 1986, served as Schuon's muqaddam/khalifa in Brazil, broke with Schuon within a few years (in 1987, by his own later statement), and became the Catholic-identifying philosopher of the Brazilian New Right — 'Brazil's most prominent post-Traditionalist' in Sedgwick's phrase; already documented as first-class critical literature in the sibling fsp project.",
       "dates": "1947–2022",
@@ -796,6 +844,7 @@
       ]
     },
     {
+      "id": "mateus-soares-de-azevedo",
       "name": "Mateus Soares de Azevedo",
       "role": "Brazilian perennialist author, journalist and translator into Portuguese of Schuon, Guénon, Lings, Stoddart and Rama Coomaraswamy; a World Wisdom author ('Men of a Single Book', 2010) and editor associated with the Schuonian/World Wisdom milieu. Felipe Souza's 2023 guest post calls him a 'prolific author' of 'Schuonian Traditionalism'. No membership of the Maryamiyya is self-disclosed or documented.",
       "dates": "1959–",
@@ -806,6 +855,7 @@
       ]
     },
     {
+      "id": "alberto-vasconcellos-queiroz",
       "name": "Alberto Vasconcellos Queiroz",
       "role": "Brazilian psychologist and public administrator in São José dos Campos; co-editor (with Mateus Soares de Azevedo) of William Stoddart's 'Remembering in a World of Forgetting' (World Wisdom, 2007) and a perennialist author in Portuguese. No initiatic affiliation is self-disclosed, and none is inferred here.",
       "dates": "b. 1963",
@@ -1348,6 +1398,7 @@
   "placesMap": {
     "note": "The order's history is geographic before it is anything else: Mostaganem, then Basel and Lausanne, then Bloomington, then São Paulo. Every recorded event that names a place is placed here. Several name two — a journey, or a decision taken in one place about another — and those are drawn at both, never at whichever happens to be written first. The year control is an aid, not a claim: it positions each place at a single first year, and this chronology deliberately leaves several dates unverified or disputed, including the date Olavo de Carvalho's break with the order is assigned to. A slider cannot show a disagreement, so read the dashed markers and the chronology entries for what is actually settled."
   },
+  "sourcing": {},
   "references": [
     {
       "id": "sedgwick-book",
