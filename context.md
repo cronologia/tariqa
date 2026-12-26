@@ -46,8 +46,8 @@ dispute should be traceable to a numbered reference in one click.
   worlds (fsspx#19 holds the dossier).
 - **To Brazil and the fsp critical literature (→ `cronologia/fsp`):**
   Olavo de Carvalho joined the order in 1986, served as Schuon's muqaddam in
-  Brazil (the 1986/87 Brazilian branch — "the first tariqa brought to Brazil
-  by Brazilians"), broke with Schuon at the end of the 1980s, and became the
+  Brazil, left within a few years (1987 by his own later statement; Sedgwick
+  calls the branch's later history "obscure"), and became the
   philosopher of the Brazilian right whose FSP criticism fsp already vaults.
 - **To the ideas (→ `cronologia/perennialism`):** the school's intellectual
   history, its journals and its reception — this repo links there rather than
@@ -88,8 +88,8 @@ dispute should be traceable to a numbered reference in one click.
 
 ## State of the dataset (as of this writing)
 
-`data/chronology.json` carries **6 facts, 30 events (1912–2025), 19 figures,
-10 organizations, an 8-item disambiguation section and 56 references**, with
+`data/chronology.json` carries **6 facts, 30 events (1912–2025), 20 figures,
+10 organizations, a 9-item disambiguation section and 82 references**, with
 **13 items still carrying an unverified flag** — list them with
 `python3 ../core/tools/unverified-report.py tariqa --markdown`. Coverage is
 strongest on the Schuon-era order and the Brazilian branch; thinnest on the
@@ -97,15 +97,15 @@ post-1998 autonomous branches.
 
 What the site renders beyond the chronology table:
 
-- **Connections graph** (`lineage`): 2 typed-edge genealogy trees with a legend
+- **Connections graph** (`lineage`): 3 typed-edge genealogy trees with a legend
   distinguishing direct from indirect links.
-- **Branches timeline** (`branchTimeline`): a "subway diagram" of 6 divisions
+- **Branches timeline** (`branchTimeline`): a "subway diagram" of 5 divisions
   forking off the trunk, with a cited caption.
 - **Glossary cross-links**: `[[tariqa]]`, `[[zawiya]]`, `[[dhikr]]`,
   `[[muqaddam]]`, `[[silsila]]`, `[[sedevacantism]]` render as links into
   `cronologia/glossary` and are validated offline against the pinned
   `data/glossary-terms.json`.
-- **Preservation**: 48 of 56 references have an Internet Archive fallback link
+- **Preservation**: 62 of 82 references have an Internet Archive fallback link
   from `data/archives.json`; the weekly `wayback.yml` workflow tops that up and
   `link-health.yml` reports rot into a single issue without ever touching the
   data.

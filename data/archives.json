@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://www.religioperennis.org/documents/stoddart/On_Rama_Coomaraswamy-by_Stoddart_and_de_Azevedo.pdf": {
       "refId": "religioperennis-rama",
@@ -181,6 +181,12 @@
       "archiveUrl": "https://web.archive.org/web/20260118110119/https://fr.wikipedia.org/wiki/La_crise_du_monde_moderne",
       "timestamp": "20260118110119",
       "checkedAt": "2026-08-03"
+    },
+    "https://icsru.au.dk/fileadmin/icsru/www.teo.au.dk/ais/personer/mark_sedgwick/articles/tradsuf.pdf": {
+      "refId": "sedgwick-tradsuf",
+      "archiveUrl": "https://web.archive.org/web/20260308200358/https://icsru.au.dk/fileadmin/icsru/www.teo.au.dk/ais/personer/mark_sedgwick/articles/tradsuf.pdf",
+      "timestamp": "20260308200358",
+      "checkedAt": "2026-12-26"
     },
     "https://lccn.loc.gov/n2007060815": {
       "refId": "worldcat-queiroz",
